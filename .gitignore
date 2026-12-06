@@ -10,3 +10,6 @@ Thumbs.db
 # Scratch
 tmp/
 ~$*
+
+# Isolate-level phenotypes (age at onset) are not distributed
+empirical_analysis/inputs/pyseer/phenotypes.txt

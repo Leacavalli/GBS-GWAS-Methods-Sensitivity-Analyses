@@ -37,6 +37,10 @@ simulation_analysis/
   outputs/
 ```
 
+### Data availability
+
+Reads are available from the NCBI Sequence Read Archive; SRA run accessions identify isolates throughout (tree tip labels, typing files). Isolate-level phenotypes (EOD vs LOD/VLOD and age at onset) are not distributed with this repository; requests should be directed to the CDC Active Bacterial Core surveillance (ABCs) program. No script in this repository reads them: all analyses start from the pyseer outputs in `empirical_analysis/inputs/pyseer/`.
+
 ### Simulation inputs
 
 Each row of the `pyseer_*` files is one pyseer test: one SNP, in one simulated phenotype, under one of the 13 population structure correction methods. They are the tables compiled by `05_run_pyseer_simulations.sh` (`sim_GWAS_results.txt`), with columns renamed. The script runs from `03_phenotype_files/` of each simulation set, in four steps (`vcf`, `filter`, `pyseer`, `summarise`), and reads the kinship and distance files produced by the GWAS pipeline.
