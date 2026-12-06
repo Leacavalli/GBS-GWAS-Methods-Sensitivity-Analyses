@@ -14,8 +14,6 @@
 #SBATCH --mem=32G
 #SBATCH --output=logs/gwas_sim_%j.out
 #SBATCH --error=logs/gwas_sim_%j.err
-#SBATCH --mail-type=BEGIN,END,FAIL
-#SBATCH --mail-user=rbalasubramanian@g.harvard.edu
 
 set -euo pipefail
 

@@ -6,7 +6,7 @@
 #  and a drop-in input for run_pyseer_simulation.sh (unmodified except for
 #  the SIMDIR= line) / its HI-aware equivalent.
 #
-#  Per coauthor feedback: for null simulations, the EOD:LOD ratio among
+#  For null simulations, the EOD:LOD ratio among
 #  reference-allele carriers should equal the EOD:LOD ratio among
 #  alternative-allele carriers, i.e. the TRUE observed ratio in this dataset
 #  (623:917 = 0.69:1). This is achieved by taking the exact same code/paths
@@ -45,8 +45,6 @@
 #SBATCH --mem=32G
 #SBATCH --output=logs/gwas_null_sim_%j.out
 #SBATCH --error=logs/gwas_null_sim_%j.err
-#SBATCH --mail-type=BEGIN,END,FAIL
-#SBATCH --mail-user=rbalasubramanian@g.harvard.edu
 
 set -euo pipefail
 
